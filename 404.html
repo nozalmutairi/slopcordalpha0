@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slopcord</title>
+<script>
+(function(){
+  var seg=location.pathname.replace(/^\/+|\/+$/g,'').split('/')[0]||'';
+  if(/^[A-Za-z0-9_-]{2,40}$/.test(seg)){location.replace('/#join='+encodeURIComponent(seg));return}
+  location.replace('/');
+})();
+</script></head>
+<body style="font-family:system-ui,sans-serif;padding:24px">Taking you to Slopcord…</body></html>
